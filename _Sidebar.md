@@ -1,3 +1,3 @@
-linkedin aqui
-blog aqui
-pix aqui
+#linkedin aqui
+#blog aqui
+#pix aqui
